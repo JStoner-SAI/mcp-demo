@@ -1,15 +1,17 @@
-Learning about MCP tools (client and server)
+# MCP tools example
 
+## Setup virtual environment and install requirements
 ```
-python -m venv .venv && source .venv/bin/activate  # Windows: .venv\Scripts\activate
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-To Run...
+## To Run locally with inspector
 ```
 mcp dev server.py
 ```
 
 Connecting with Claude Desktop...
 ```
+
 ```
