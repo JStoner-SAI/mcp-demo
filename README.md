@@ -37,5 +37,11 @@ Add the following to `~/Library/Application Support/Claude/claude_desktop_config
 ```
 Note: your path will likely be different
 
+## Troubleshooting
+If Claude desktop thows an error due to calling the tool multiple times before it gets a response, try giving it the following instruction.
+```
+INSTRUCTION: Do not call a new MCP Tool until after a response is given from all existing tool calls.
+```
+
 ## Cleanup
 You can run `deactivate` in the terminal to end the .venv virtual environment
