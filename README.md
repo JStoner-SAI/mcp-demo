@@ -36,3 +36,6 @@ Add the following to `~/Library/Application Support/Claude/claude_desktop_config
 }
 ```
 Note: your path will likely be different
+
+## Cleanup
+You can run `diactivate` in the terminal to end the .venv virtual environment
