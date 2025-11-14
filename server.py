@@ -19,7 +19,7 @@ def roll(sides: int, adv: bool) -> int:
     return roll_1
 
 # @mcp.tool()
-# def roll_n_d6(number_of_rolls: int) -> int:
+# def roll_n_d6(number_of_rolls: int) -> list[int]:
 #     """
 #     Roll N six sided dice.
 #     Return the rolled values in an array
